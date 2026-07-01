@@ -5,7 +5,7 @@
 
 static const char *TAG = "boot";
 
-void app_main(void) {
+extern "C" void app_main(void) {
     esp_log_level_set("*", ESP_LOG_INFO);
     ESP_LOGI(TAG, "IH-2000 v2: booted");
     vTaskDelete(NULL);

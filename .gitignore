@@ -6,3 +6,4 @@ build/
 *.map
 sdkconfig
 sdkconfig.old
+./commitmsg.txt

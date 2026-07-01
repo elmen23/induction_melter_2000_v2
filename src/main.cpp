@@ -1,10 +1,12 @@
 #include <stdio.h>
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#include "esp_log.h"
 
-extern "C" void app_main(void);
+static const char *TAG = "boot";
 
 void app_main(void) {
-    printf("IH-2000 v2: booted\n");
+    esp_log_level_set("*", ESP_LOG_INFO);
+    ESP_LOGI(TAG, "IH-2000 v2: booted");
     vTaskDelete(NULL);
 }
